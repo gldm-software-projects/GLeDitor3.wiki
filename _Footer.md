@@ -1,2 +1,2 @@
 <hr/>
-Gian Luca De Michelis
+GLeDitor3 - a project by Gian Luca De Michelis
